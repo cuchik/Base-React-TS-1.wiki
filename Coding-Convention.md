@@ -28,10 +28,7 @@ This document provides guidelines for coding convention and the rules which we m
     }
     ```
     
-    - Need to formatting all available source code in **src** folder? Please execute `npm run format` that is defined with the script in *package.json*
-    
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2234f920-cedc-4127-9467-799702a4db8c/Screenshot_from_2020-04-03_11-36-46.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2234f920-cedc-4127-9467-799702a4db8c/Screenshot_from_2020-04-03_11-36-46.png)
-    
+    - Need to formatting all available source code in **src** folder? Please execute `yarn lint:fix` or `npm run lint:fix` that is defined with the script in *package.json*
 
 ---
 
