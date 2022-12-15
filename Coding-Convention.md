@@ -57,7 +57,7 @@ This document provides guidelines for coding convention and the rules which we m
     - Normally, if you code had eslint error, it will make red highlight on your code, please check and resolve it
     - If you still don't see red highlight on your code, please check command line and resolve all warnings
     
-- **Don't make your component had more than 300 lines code**, if your component has more HTML section, please create new children stateless component and import into your parent component
+- **Don't make your component had more than 300/500/700 (will config) lines code**, if your component has more HTML section, please create new children stateless component and import into your parent component
 - **Must to use Formik and Yup if you want to render Form**, never use redux action to update form field value. Formik and Yup will cover all about the Form
 - **Must to use absolute import path instead of relative import path**
     - Example
