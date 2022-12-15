@@ -75,9 +75,8 @@ This document provides guidelines for coding convention and the rules which we m
         ```// At your component, please use
         import classes from './YourComponentName.module.scss'
         // Then use classes at anywhere you want on your component
-        // This style will be scoped and it will apply for your component only```
+        // This style will be scoped and it will apply for your component only
      
-        
 ## Tips
 
 - **Use 'data' and 'func' as props for child component,** we are using hook and function component, so we can map data props and func props from parent component to child component easier
