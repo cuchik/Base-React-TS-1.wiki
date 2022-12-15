@@ -64,37 +64,20 @@ This document provides guidelines for coding convention and the rules which we m
     
     ```jsx
     // It is absolute import path
-    import { USER_CHANGE_PASSWORD_FAIL } from "actions/loginStateActions";
+    import { somethings } from "abc/xyz";
     // It is relative import path
-    import { ANY_FIELD_UPDATE, STATE_DETAIL_CHANGE, updatedObject } from "../actions/formActions";
+    import { somethings } from "../xyz";
     /* absolute import path will help us can move this file into other folder easier without updating import path*/
     ```
     
 - **Use SCSS module to define style for component**
     - References link**:** [https://blog.bitsrc.io/how-to-use-sass-and-css-modules-with-create-react-app-83fa8b805e5e](https://blog.bitsrc.io/how-to-use-sass-and-css-modules-with-create-react-app-83fa8b805e5e)
-    - References File Name at: src/views/Login/UserUpdatePassword
-    - Example
-        
-        ```jsx
-        // Folder structrue
-        - UserUpdatePassword (folder)
-         + index.js (file)
-         + view.jsx (file)
-         + UserUpdatePassword.module.scss (file)
         // At your component, please use
-        import classes from './UserUpdatePassword.module.scss'
+        import classes from './YourComponentName.module.scss'
         // Then use classes at anywhere you want on your component
         // This style will be scoped and it will apply for your component only
         ```
         
-- **Folder structure**
-    - **Stateful component**
-        - index.js (connect redux, define props from action and state of redux store
-        - view.jsx (contain component source code)
-    - **Stateless component**
-        - index.jsx (contain component source code, should not use redux connection for Stateless component)
-    - **Reference**: please take a look folder 'src/views/ProductTesting' to have more detail
-
 ## Tips
 
 - **Use 'data' and 'func' as props for child component,** we are using hook and function component, so we can map data props and func props from parent component to child component easier
