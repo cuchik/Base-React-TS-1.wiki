@@ -19,3 +19,8 @@
 1. react-i18next (https://github.com/i18next/react-i18next)
 # IE handling
 1. react-app-polyfill (https://github.com/facebook/create-react-app#readme)
+# Coding format and convention
+1. eslint
+2. prettier
+3. husky - create precommit to make sure code is passed eslint before commit to repo
+4. lint-staged - create precommit to make sure code is passed eslint before commit to repo
