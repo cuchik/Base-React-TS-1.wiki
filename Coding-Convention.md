@@ -79,27 +79,17 @@ This document provides guidelines for coding convention and the rules which we m
      
 ## Tips
 
-- **Use 'data' and 'func' as props for child component,** we are using hook and function component, so we can map data props and func props from parent component to child component easier
-    - Example:
-    
-    ```jsx
-    <ConnectionStatus
-    	data={{ classes, supplier }}
-    	func={{ formatDate, handleClickOpen }}
-    />
-    ```
-    
 - **Try to focus on eslint warning**, it will help you a lot to make your component more clean and easier to map props from parent component to child component
     - Example:
         - I assume i already had HTML block from parent component
-        - Then i will create new jsx file and import React from 'react'
-        - Then i will define const childCo = props ⇒ { return (); }
+        - Then i will create new jsx/tsx file and import React from 'react'
+        - Then i will define const ChildCo = props ⇒ { return (); }
         - Then i will pass HTML from parent component into render function of  this component
         - Then i will see a lot of eslint warning when i scroll from top to bottom
-        - This warning is undefined props data or props function which childCo is using
-        - Then i will focus on it and import or define all of what childCo need to use
+        - This warning is undefined props data or props function which ChildCo is using
+        - Then i will focus on it and import or define all of what ChildCo need to use
         - And it will help you save a lot of times when you split big HTML into child component
-- **Try to control state at root (parent) component, it means almost childCo is stateless component**
+- **Try to control state at root (parent) component, it means almost ChildCo is stateless component**
 - **If you would like to use arrow function (function expression) inside React functional component,** make sure you define it first before call it (cause they’re not **hoisted**. Ref is [[here](https://stackoverflow.com/questions/55968738/difference-between-arrow-functions-and-regular-functions-inside-react-functional)](https://stackoverflow.com/questions/55968738/difference-between-arrow-functions-and-regular-functions-inside-react-functional).
 - **When do we use Stateless component (only receive props and render HTML + CSS)**
     - **Your component is not defined by any router** - it means you must to access to your component base on one parent component
@@ -107,4 +97,3 @@ This document provides guidelines for coding convention and the rules which we m
 - **When do we use Stateful component (we will connect it with redux)**
     - **When you component is the router defined**, it means you component is one router and we can access to it alone without any related page
     - **When your reuse component has same props data at many places**, and this data will be received from redux store
-- **Should have 2 files for your stateful component:** **index.js** (connect redux) and **view.jsx** (render component)
