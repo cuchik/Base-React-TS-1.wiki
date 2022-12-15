@@ -72,11 +72,11 @@ This document provides guidelines for coding convention and the rules which we m
     
 - **Use SCSS module to define style for component**
     - References link**:** [https://blog.bitsrc.io/how-to-use-sass-and-css-modules-with-create-react-app-83fa8b805e5e](https://blog.bitsrc.io/how-to-use-sass-and-css-modules-with-create-react-app-83fa8b805e5e)
-        // At your component, please use
+        `// At your component, please use
         import classes from './YourComponentName.module.scss'
         // Then use classes at anywhere you want on your component
-        // This style will be scoped and it will apply for your component only
-        ```
+        // This style will be scoped and it will apply for your component only`
+     
         
 ## Tips
 
