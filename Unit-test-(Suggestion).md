@@ -6,11 +6,11 @@
 # Where do we need to write unit test
 1. UI component
 2. Redux
-	a. Type
-	b. Reducer
-	c. Actions
-	d. Utils
-	e. Hooks
+* Type
+* Reducer
+* Actions
+* Utils
+* Hooks
 3. Api defined
 4. Utils
 # Example
