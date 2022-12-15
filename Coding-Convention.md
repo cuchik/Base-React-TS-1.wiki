@@ -1,15 +1,6 @@
 # Introduction
 
 This document provides guidelines for coding convention and the rules which we must to apply.
-
-- **Style guides**
-    
-    Javascript style guide
-    
-    React style guide
-    
-- **Rules**
-- **Tips**
 - **Code auto-formatting with Prettier**
     
     <aside>
